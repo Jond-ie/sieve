@@ -48,6 +48,8 @@ I haven't tested iOS 15 or 17, or a real phone on iOS 18, 26 or 27. If you try S
 
 [Open an issue](../../issues/new/choose) with your device, iOS version, jailbreak and Sieve version (Settings → About in the app). For a crash, attach the log from Settings → Privacy & Security → Analytics & Improvements → Analytics Data.
 
+For questions, or if you're not sure it's a bug, ask in #help on the [Discord](https://discord.gg/PGwp7q2xW2).
+
 ## Licence and credits
 
 Sieve is free for personal use. All rights reserved: don't resell or redistribute it. The parts below keep their own licences, and every licence text ships in the app (Settings → Credits & Licences).
