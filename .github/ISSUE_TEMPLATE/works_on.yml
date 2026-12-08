@@ -1,0 +1,33 @@
+name: Works on my iPhone
+description: Sieve works (or doesn't) on your iOS version. These reports decide when the beta ends.
+title: "[Report] "
+labels: ["device-report"]
+body:
+  - type: input
+    id: device
+    attributes:
+      label: Device model
+      placeholder: e.g. iPhone 12
+    validations:
+      required: true
+  - type: input
+    id: ios
+    attributes:
+      label: iOS version and jailbreak
+      placeholder: e.g. iOS 15.8, Dopamine 2.x (Rootless)
+    validations:
+      required: true
+  - type: checkboxes
+    id: tried
+    attributes:
+      label: What worked?
+      options:
+        - label: Firewall (an app blocked on Wi-Fi or cellular couldn't connect)
+        - label: DNS Protection (ads or trackers blocked)
+        - label: VPN with a proxy, WireGuard or Tor
+        - label: Activity showed lookups and connections
+        - label: Removing Sieve left the internet working
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything that didn't work

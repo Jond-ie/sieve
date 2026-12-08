@@ -1,0 +1,50 @@
+name: Crash report
+description: Sieve crashed or its settings stopped working.
+title: "[Crash] "
+labels: ["crash"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Crash logs are in **Settings → Privacy & Security → Analytics & Improvements → Analytics Data**. Look for an entry from the time of the crash starting with **Sieve**, **sieved**, **sieve-dnsd** or **sieve-vpnd**.
+        **Before posting, remove anything personal** (Wi-Fi names, IP addresses, proxy servers).
+  - type: input
+    id: device
+    attributes:
+      label: Device model
+      placeholder: e.g. iPhone XR
+    validations:
+      required: true
+  - type: input
+    id: ios
+    attributes:
+      label: iOS version and jailbreak
+      placeholder: e.g. iOS 16.0.3, Dopamine 2.x (Rootless)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Sieve version
+      placeholder: e.g. 1.0.0 beta 1
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: What were you doing?
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Crash log
+      description: Paste the text or attach the .ips file.
+      render: text
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I checked the log and removed anything personal.
+          required: true
